@@ -4,9 +4,9 @@
     "patientId": "patient-ananya",
     "doctorId": "dr-iyer",
     "startIso": "2026-04-23T10:30:00+05:30",
-    "status": "booked",
+    "status": "cancelled",
     "createdAtIso": "2026-04-20T08:00:00.000Z",
-    "updatedAtIso": "2026-04-20T08:00:00.000Z",
+    "updatedAtIso": "2026-04-22T06:23:20.097Z",
     "source": "inbound"
   },
   {
@@ -27,6 +27,16 @@
     "status": "booked",
     "createdAtIso": "2026-04-20T08:00:00.000Z",
     "updatedAtIso": "2026-04-20T08:00:00.000Z",
+    "source": "inbound"
+  },
+  {
+    "id": "aff9b170-bfbd-4c07-85e7-29f7d19d3d94",
+    "patientId": "patient-ananya",
+    "doctorId": "dr-iyer",
+    "startIso": "2026-04-23T09:00:00+05:30",
+    "status": "booked",
+    "createdAtIso": "2026-04-22T07:31:12.321Z",
+    "updatedAtIso": "2026-04-22T07:31:12.321Z",
     "source": "inbound"
   }
 ]

@@ -36,13 +36,60 @@ function detectIntent(lower: string): IntentName {
   if (includesAny(lower, ["no", "reject", "nahin", "vendam", "வேண்டாம்"])) {
     return "reject";
   }
-  if (includesAny(lower, ["reschedule", "move", "change", "badal", "maatru"])) {
+  if (
+    includesAny(lower, [
+      "reschedule",
+      "move",
+      "change",
+      "badal",
+      "maatru",
+      "रीशेड्यूल",
+      "रिशेड्यूल",
+      "शिफ्ट",
+      "बदल",
+      "மாற்று",
+      "மாத்து",
+      "shift"
+    ])
+  ) {
     return "reschedule";
   }
-  if (includesAny(lower, ["cancel", "drop", "radd", "ரத்து", "cancel pann"])) {
+  if (
+    includesAny(lower, [
+      "cancel",
+      "drop",
+      "radd",
+      "ரத்து",
+      "cancel pann",
+      "कैंसल",
+      "कैंसिल",
+      "कॅन्सल",
+      "कॅन्सिल",
+      "cancel karo",
+      "cancellation",
+      "ரத்து பண்ணு",
+      "கேன்சல்"
+    ])
+  ) {
     return "cancel";
   }
-  if (includesAny(lower, ["book", "schedule", "appointment", "slot", "buk", "பதிவு"])) {
+  if (
+    includesAny(lower, [
+      "book",
+      "schedule",
+      "appointment",
+      "slot",
+      "buk",
+      "பதிவு",
+      "बुक",
+      "बुकिंग",
+      "अपॉइंटमेंट",
+      "स्लॉट",
+      "ஷெட்யூல்",
+      "அப்பாயின்ட்மெண்ட்",
+      "slot venum"
+    ])
+  ) {
     return "book";
   }
   if (includesAny(lower, ["what", "status", "upcoming"])) {

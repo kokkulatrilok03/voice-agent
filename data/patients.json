@@ -7,7 +7,10 @@
     "preferredDoctorId": "dr-iyer",
     "preferredTimeWindow": "morning",
     "lastAppointmentId": "appt-seed-1",
-    "notes": ["Prefers weekday morning visits", "Responds well to voice reminders"]
+    "notes": [
+      "Prefers weekday morning visits",
+      "Responds well to voice reminders"
+    ]
   },
   {
     "id": "patient-raghav",
@@ -17,7 +20,9 @@
     "preferredDoctorId": "dr-mehta",
     "preferredTimeWindow": "afternoon",
     "lastAppointmentId": "appt-seed-2",
-    "notes": ["Usually reschedules if slot is after 6 PM"]
+    "notes": [
+      "Usually reschedules if slot is after 6 PM"
+    ]
   },
   {
     "id": "patient-kavin",
@@ -27,6 +32,8 @@
     "preferredDoctorId": "dr-ramachandran",
     "preferredTimeWindow": "evening",
     "lastAppointmentId": "appt-seed-3",
-    "notes": ["Tamil preference must persist across sessions"]
+    "notes": [
+      "Tamil preference must persist across sessions"
+    ]
   }
 ]
