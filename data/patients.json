@@ -1,0 +1,32 @@
+[
+  {
+    "id": "patient-ananya",
+    "name": "Ananya Rao",
+    "phone": "+91-9000000001",
+    "preferredLanguage": "en-IN",
+    "preferredDoctorId": "dr-iyer",
+    "preferredTimeWindow": "morning",
+    "lastAppointmentId": "appt-seed-1",
+    "notes": ["Prefers weekday morning visits", "Responds well to voice reminders"]
+  },
+  {
+    "id": "patient-raghav",
+    "name": "Raghav Sharma",
+    "phone": "+91-9000000002",
+    "preferredLanguage": "hi-IN",
+    "preferredDoctorId": "dr-mehta",
+    "preferredTimeWindow": "afternoon",
+    "lastAppointmentId": "appt-seed-2",
+    "notes": ["Usually reschedules if slot is after 6 PM"]
+  },
+  {
+    "id": "patient-kavin",
+    "name": "Kavin Subramanian",
+    "phone": "+91-9000000003",
+    "preferredLanguage": "ta-IN",
+    "preferredDoctorId": "dr-ramachandran",
+    "preferredTimeWindow": "evening",
+    "lastAppointmentId": "appt-seed-3",
+    "notes": ["Tamil preference must persist across sessions"]
+  }
+]

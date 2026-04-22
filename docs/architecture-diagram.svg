@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940" fill="none">
+  <rect width="1600" height="940" fill="#08111F"/>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#142742"/>
+      <stop offset="1" stop-color="#0E1D32"/>
+    </linearGradient>
+  </defs>
+  <text x="70" y="86" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="42" font-weight="700">Real-Time Multilingual Clinical Voice Agent</text>
+  <text x="70" y="124" fill="#9CB2CC" font-family="Arial, sans-serif" font-size="22">Reference architecture for the submission demo</text>
+
+  <rect x="70" y="180" width="300" height="200" rx="24" fill="url(#panel)" stroke="#70E0C2" stroke-opacity="0.4"/>
+  <text x="100" y="230" fill="#70E0C2" font-family="Arial, sans-serif" font-size="24" font-weight="700">Voice Client</text>
+  <text x="100" y="270" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Browser STT</text>
+  <text x="100" y="305" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">WebSocket / HTTP turn send</text>
+  <text x="100" y="340" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Speech synthesis playback</text>
+
+  <rect x="470" y="140" width="360" height="280" rx="24" fill="url(#panel)" stroke="#70E0C2" stroke-opacity="0.4"/>
+  <text x="500" y="190" fill="#70E0C2" font-family="Arial, sans-serif" font-size="24" font-weight="700">Low-Latency Orchestrator</text>
+  <text x="500" y="230" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Language detection</text>
+  <text x="500" y="265" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Intent + slot extraction</text>
+  <text x="500" y="300" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Tool selection and sequencing</text>
+  <text x="500" y="335" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Trace + latency logging</text>
+  <text x="500" y="370" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Response text assembly</text>
+
+  <rect x="910" y="120" width="300" height="150" rx="24" fill="url(#panel)" stroke="#FF8C5A" stroke-opacity="0.5"/>
+  <text x="940" y="170" fill="#FF8C5A" font-family="Arial, sans-serif" font-size="24" font-weight="700">Session Memory</text>
+  <text x="940" y="210" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Current intent</text>
+  <text x="940" y="242" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Pending confirmation</text>
+
+  <rect x="910" y="320" width="300" height="180" rx="24" fill="url(#panel)" stroke="#FF8C5A" stroke-opacity="0.5"/>
+  <text x="940" y="370" fill="#FF8C5A" font-family="Arial, sans-serif" font-size="24" font-weight="700">Long-Term Memory</text>
+  <text x="940" y="410" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Preferred language</text>
+  <text x="940" y="442" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Doctor/time preferences</text>
+  <text x="940" y="474" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Prior appointment history</text>
+
+  <rect x="1270" y="180" width="260" height="220" rx="24" fill="url(#panel)" stroke="#70E0C2" stroke-opacity="0.4"/>
+  <text x="1300" y="230" fill="#70E0C2" font-family="Arial, sans-serif" font-size="24" font-weight="700">Scheduling Tools</text>
+  <text x="1300" y="270" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Search availability</text>
+  <text x="1300" y="305" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Book / reschedule</text>
+  <text x="1300" y="340" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Cancel / alternative slots</text>
+
+  <rect x="470" y="520" width="480" height="260" rx="24" fill="url(#panel)" stroke="#70E0C2" stroke-opacity="0.4"/>
+  <text x="500" y="570" fill="#70E0C2" font-family="Arial, sans-serif" font-size="24" font-weight="700">Observability + Campaign Layer</text>
+  <text x="500" y="610" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Visible reasoning trace in UI</text>
+  <text x="500" y="645" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Per-turn latency log (speech end to first audio)</text>
+  <text x="500" y="680" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Outbound reminder and follow-up mode</text>
+  <text x="500" y="715" fill="#EAF3FF" font-family="Arial, sans-serif" font-size="21">Redis / queue adapters can replace file stores</text>
+
+  <line x1="370" y1="280" x2="470" y2="280" stroke="#70E0C2" stroke-width="4"/>
+  <polygon points="470,280 450,268 450,292" fill="#70E0C2"/>
+
+  <line x1="830" y1="230" x2="910" y2="195" stroke="#FF8C5A" stroke-width="4"/>
+  <polygon points="910,195 889,193 897,212" fill="#FF8C5A"/>
+
+  <line x1="830" y1="320" x2="910" y2="390" stroke="#FF8C5A" stroke-width="4"/>
+  <polygon points="910,390 890,381 877,396" fill="#FF8C5A"/>
+
+  <line x1="1210" y1="260" x2="1270" y2="260" stroke="#70E0C2" stroke-width="4"/>
+  <polygon points="1270,260 1250,248 1250,272" fill="#70E0C2"/>
+
+  <line x1="650" y1="420" x2="650" y2="520" stroke="#70E0C2" stroke-width="4"/>
+  <polygon points="650,520 638,500 662,500" fill="#70E0C2"/>
+
+  <text x="70" y="878" fill="#9CB2CC" font-family="Arial, sans-serif" font-size="20">Target fast path: STT end event → orchestration → tool calls → response text → TTS start under 450 ms</text>
+</svg>

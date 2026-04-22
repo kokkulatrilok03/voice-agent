@@ -1,0 +1,12 @@
+{
+  "name": "clinical-voice-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Real-time multilingual voice AI agent demo for clinical appointment booking.",
+  "scripts": {
+    "dev": "node --experimental-strip-types server/index.ts",
+    "start": "node --experimental-strip-types server/index.ts",
+    "test": "node --experimental-strip-types test/run-tests.ts"
+  }
+}
