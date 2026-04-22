@@ -58,8 +58,10 @@ async function readJson(req: import("node:http").IncomingMessage): Promise<any> 
 }
 
 function serveStatic(pathname: string, res: import("node:http").ServerResponse) {
-  const relativePath = pathname === "/" ? "public/index.html" : pathname.replace(/^\/+/, "");
-  const filePath = join(process.cwd(), relativePath);
+  const relativePath = pathname === "/" ? "index.html" : pathname.replace(/^\/+/, "");
+  const publicFilePath = join(process.cwd(), "public", relativePath);
+  const rootFilePath = join(process.cwd(), relativePath);
+  const filePath = existsSync(publicFilePath) ? publicFilePath : rootFilePath;
   if (!existsSync(filePath)) {
     res.writeHead(404);
     res.end("Not found");
